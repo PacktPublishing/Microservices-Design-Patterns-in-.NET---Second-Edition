@@ -132,3 +132,23 @@ access, messaging, observability, and cloud deployments, as well as helping team
 </ul>
 
 </details>
+
+
+<details> 
+  <summary><h2>Errata</h2></summary>
+  <ul>
+    <li>
+      <b>Page 67</b>: The code snippet under the <b>POST</b> section accidentally displays the <code>DeleteAppointment</code> code block instead of the creation logic (causing the delete code to appear twice—once under POST and once under DELETE).
+
+Here is the correct code snippet that should replace the erroneous code block under the POST section:
+<pre><code>
+[HttpPost]
+public async Task CreateAppointment([FromBody] Appointment appointment)
+{
+    _context.Appointments.Add(appointment);
+    await _context.SaveChangesAsync();
+    return CreatedAtAction(nameof(GetAppointmentById), new { id = appointment.Id }, appointment);
+}
+</code></pre>
+</li></ul>  
+</details>
