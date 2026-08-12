@@ -1,7 +1,7 @@
 <a href="https://www.packtpub.com/en-us/unlock"><img src="https://drive.google.com/uc?export=view&id=1lQCTQQ8iV5pGuPA1n5wuds-3pwJi0OD_"></a>
 <h1 align="center">
 Microservices Design Patterns in .NET, Second Edition</h1>
-<p align="center">This is the code repository for <a href ="https://www.packtpub.com/en-us/product/microservices-design-patterns-in-net-second-edition/9781837027415"> Microservices Design Patterns in .NET, Second Edition</a>, published by Packt.
+<p align="center">This is the code repository for <a href ="https://www.packtpub.com/en-us/product/microservices-design-patterns-in-net-9781837027408"> Microservices Design Patterns in .NET, Second Edition</a>, published by Packt.
 </p>
 
 <h2 align="center">
@@ -20,7 +20,7 @@ Trevoir Williams</p>
 </p>
 <details open> 
   <summary><h2>About the book</summary>
-<a href="https://www.packtpub.com/en-us/product/microservices-design-patterns-in-net-second-edition/9781837027415">
+<a href="https://www.packtpub.com/en-us/product/microservices-design-patterns-in-net-9781837027408">
 <img src="https://content.packt.com/B32048/cover_image_small.jpg" alt="Microservices Design Patterns in .NET, Second Edition" height="256px" align="right">
 </a>
 
@@ -125,9 +125,9 @@ access, messaging, observability, and cloud deployments, as well as helping team
   <summary><h2>Other related books</h2></summary>
 <ul>
 
-  <li><a href="https://www.packtpub.com/en-us/product/c-14-and-net-10--modern-cross-platform-development-fundamentals-tenth-edition/9781836206637">C# 14 and .NET 10 – Modern Cross-Platform Development Fundamentals, Tenth Edition</a></li>
+  <li><a href="https://www.packtpub.com/en-us/product/c-14-and-net-10-modern-cross-platform-development-fundamentals-9781836206620">C# 14 and .NET 10 – Modern Cross-Platform Development Fundamentals, Tenth Edition</a></li>
 
-  <li><a href="https://www.packtpub.com/en-us/product/real-world-web-development-with-net-10-second-edition/9781835888926">Real-World Web Development with .NET 10, Second Edition</a></li>
+  <li><a href="https://www.packtpub.com/en-us/product/real-world-web-development-with-net-10-9781835888933">Real-World Web Development with .NET 10, Second Edition</a></li>
  
 </ul>
 
